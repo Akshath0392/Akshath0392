@@ -23,6 +23,7 @@ Senior Engineering Manager at **Vymo**, based in Bengaluru, India. 13+ years sca
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [DeliverRadar](https://github.com/Akshath0392/deliverradar) | Jira-native delivery intelligence platform with dashboards, health scoring, AI copilot, and Slack integration | Java, Spring Boot, React, PostgreSQL, pgvector |
+| [Watch](https://github.com/Akshath0392/watch) | A manager's daily operating system — day planner, team pulse, AI-drafted EOD digests | Java, Spring Boot, React, TypeScript |
 | [AI Ecosystem](https://github.com/Akshath0392/ai-ecosystem) | Multi-model AI orchestration framework that routes tasks to specialized agents with vector memory and observability | Python, LangChain, ChromaDB |
 | [BandViz](https://github.com/Akshath0392/bandviz) | Post-sale bandwidth management application for engineering managers | Java, Spring Boot, React, PostgreSQL |
 | [Stock Agent](https://github.com/Akshath0392/agents) | CLI agent that fetches live stock prices from BSE/NSE using configurable LLM backends | Python |
